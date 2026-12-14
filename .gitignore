@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.html
+private/
+.DS_Store
+!examples/demo.html

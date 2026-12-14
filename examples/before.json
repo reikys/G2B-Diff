@@ -1,0 +1,19 @@
+{
+  "response": {
+    "header": {"resultCode": "00"},
+    "body": {
+      "items": [{
+        "bidNtceNo": "DEMO00001",
+        "bidNtceOrd": "000",
+        "bidNtceNm": "[가상 예제] 교육장 전산 장비 구매",
+        "ntceInsttNm": "가상교육센터",
+        "presmptPrce": "10000000",
+        "asignBdgtAmt": 11000000,
+        "bidClseDt": "2026-04-01 10:00:00",
+        "opengDt": "2026-04-01 11:00:00",
+        "규격": "교육용 PC 10대",
+        "참가조건": "제품 사양서 제출"
+      }]
+    }
+  }
+}

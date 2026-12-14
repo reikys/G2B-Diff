@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공고 비교 · DEMO00001</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.6 system-ui,sans-serif;margin:0;color:#183245;background:#f3f6f8;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1050px;margin:auto;background:white;padding:clamp(14px,4vw,52px)}
+header{border-top:5px solid #15675b}h1{font-size:clamp(22px,4vw,34px);margin:.4em 0}
+h2{font-size:20px;margin:1.6em 0 .5em}small,strong{color:#116459}
+div{overflow:auto}table{width:100%;min-width:560px;border-collapse:collapse;table-layout:fixed}
+th,td{border-bottom:1px solid #dce4e9;text-align:left;padding:11px;vertical-align:top;white-space:pre-wrap}
+thead{background:#183245;color:white}thead th:first-child{width:17%}thead th:last-child{width:16%}
+.changed,.new{background:#e2f6f0;color:#124b40}.gap{background:#fff4dc;color:#714915}
+.old{background:#ffe9e4;color:#882a1b}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7fa;padding:15px}
+pre span{display:inline-block;width:100%}p{color:#455d70}tr{break-inside:avoid}
+@media print{main{padding:0}body{font-size:11px}table{min-width:0}div{overflow:visible}}
+</style></head><body><main><header><p><small>G2B-Diff　/　입찰공고 변경 검토</small></p>
+<h1>[가상 예제] 교육장 전산 장비 구매</h1><p>DEMO00001　·　차수 000 → 001</p></header>
+<h2>공고 항목　변경 5건 · 한쪽 누락 1건</h2>
+<div><table><thead><tr><th>항목</th><th>이전</th><th>이후</th><th>판정</th></tr></thead>
+<tbody><tr class=""><th scope="row">공고명</th><td>[가상 예제] 교육장 전산 장비 구매</td><td>[가상 예제] 교육장 전산 장비 구매</td><td>동일</td></tr><tr class=""><th scope="row">공고종류</th><td>—</td><td>—</td><td>자료 없음</td></tr><tr class=""><th scope="row">공고기관</th><td>가상교육센터</td><td>가상교육센터</td><td>동일</td></tr><tr class=""><th scope="row">수요기관</th><td>—</td><td>—</td><td>자료 없음</td></tr><tr class="changed"><th scope="row">추정가격</th><td>10,000,000원</td><td>12,000,000원<br><strong>+2,000,000원</strong></td><td>변경</td></tr><tr class="changed"><th scope="row">배정예산</th><td>11,000,000원</td><td>13,200,000원<br><strong>+2,200,000원</strong></td><td>변경</td></tr><tr class="changed"><th scope="row">입찰마감</th><td>2026-04-01 10:00:00</td><td>2026-04-03 10:00:00</td><td>변경</td></tr><tr class="gap"><th scope="row">개찰일시</th><td>2026-04-01 11:00:00</td><td>—</td><td>이후 누락</td></tr><tr class="changed"><th scope="row">규격</th><td>교육용 PC 10대</td><td>교육용 PC 12대</td><td>변경</td></tr><tr class="changed"><th scope="row">참가조건</th><td>제품 사양서 제출</td><td>제품 사양서와 납품계획서 제출</td><td>변경</td></tr></tbody></table></div>
+<p>— 표시는 비교할 값이 없다는 뜻입니다. 누락만으로 조건이 폐지되거나 추가됐다고 판단할 수 없습니다.</p>
+<h2>규격서 본문 비교</h2><pre><span class="old">--- 이전</span>
+<span class="new">+++ 이후</span>
+<span class="context">@@ -1,4 +1,4 @@</span>
+<span class="context"> 가상 규격서</span>
+<span class="old">-수량 10대</span>
+<span class="old">-메모리 16GB</span>
+<span class="new">+수량 12대</span>
+<span class="new">+메모리 32GB</span>
+<span class="context"> 무상 보증 1년</span></pre>
+<p>지원하는 공고 항목과 별도 입력한 규격서 텍스트만 비교합니다. 제출 전 원공고와 정정공고의 첨부 문서를 대조하세요.</p>
+</main></body></html>
